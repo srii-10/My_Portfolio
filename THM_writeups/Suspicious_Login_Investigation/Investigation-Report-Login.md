@@ -4,12 +4,12 @@
 <img width="903" height="185" alt="1" src="https://github.com/user-attachments/assets/461769ac-de76-4e0c-bbb5-52236eda96cb" />
 
 **List of entities involved:**
-- Suspicious IP: `221.181.185.159`
+- Suspicious IP: `221.181.185[.]159`
 - Port: `22 (SSH)`
 - Timestamp: `25/09/2026 13:23` & `25/09/2026 13:27`
 
 ### Investigation & Analysis
-At 25/09/2026 13:23, an alert appeared indicating unauthorized login attempts from IP address `221.181.185.159` via port `22 (SSH)`.
+At 25/09/2026 13:23, an alert appeared indicating unauthorized login attempts from IP address `221.181.185[.]159` via port `22 (SSH)`.
 
 Four minutes later, at 25/09/2026 13:27, a successful login was detected from the same suspicious IP address through SSH. The correlation between the failed login attempts and the subsequent successful login from the same source IP indicates suspicious authentication activity and raises the possibility of a successful brute-force attack.
 
@@ -29,7 +29,7 @@ The alert was classified **True Positive (TP)** based on the malicious IP reputa
 The incident was escalated to the right person according to the SOC escalation procedure.
 
 ### Containment
-Following the investigation and escalation process, the malicious IP address `221.181.185.159` was blocked on the firewall to stop the attack as an initial mitigation measure, in accordance with authorization from the relevant authorities. <br>
+Following the investigation and escalation process, the malicious IP address `221.181.185[.]159` was blocked on the firewall to stop the attack as an initial mitigation measure, in accordance with authorization from the relevant authorities. <br>
 <img width="771" height="205" alt="6" src="https://github.com/user-attachments/assets/89224308-9f13-4134-8689-fd4d94d467bb" />
 
 ### Final Assessment
