@@ -1,20 +1,10 @@
 # Cybersecurity Portfolio
 
 ## About
-Hi! I'm **SRI SEPTINA**, an aspiring **Cybersecurity Analyst** interested in security investigation, threat analysis, and understanding security incidents through hands-on practice.
-
-This portfolio documents my cybersecurity learning journey through practical projects, investigations, and hands-on labs, including the analysis of suspicious activities, security events, indicators of compromise, and supporting evidence.
-
-Each project contains investigation cases and documentation of the analysis process, findings, and recommended actions.
+Hi! I'm **Sri Septina**, an aspiring **Cybersecurity Analyst**. This portfolio documents my hands-on practice in investigating security alerts, analyzing evidence, and recommending response actions.
 
 ## Skills
-### Technical Skills
-- Security Investigation
-- Threat Analysis
-- Log Analysis
-- IOC Identification
-- Incident Investigation
-- Security Documentation
+Alert Triage · Log Analysis · IOC Identification · Incident Investigation · Security Documentation
 
 ### Soft Skills
 - Analytical Thinking
@@ -28,6 +18,9 @@ Each project contains investigation cases and documentation of the analysis proc
 | ------------------------------------------------|--------------------------------------------------------|
 | **[THM Write-ups](./THM_writeups)**              | Project 01 - Alert Investigation<br>Project 02 - Network Traffic Analysis Basics<br>Project 03 - Introduction to SIEM<br>Project 04 - Suspicious Login Investigation |
 
-## Contact
-<a href="https://www.linkedin.com/in/sri-septina/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://tryhackme.com/p/Moon4rm0r"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" /></a>
+| Project | Focus |
+|---|---|
+| [Alert Investigation](./THM_writeups/Alert_Investigation/) | Phishing alert triage and event correlation |
+| [Network Traffic Analysis](./THM_writeups/Network_Traffic_Analysis_Basics/) | Suspicious HTTP and DNS traffic |
+| [Introduction to SIEM](./THM_writeups/Introduction_to_SIEM/) | Suspicious process detection |
+| [Suspicious Login Investigation](./THM_writeups/Suspicious_Login_Investigation/) | SSH brute force and containment |
