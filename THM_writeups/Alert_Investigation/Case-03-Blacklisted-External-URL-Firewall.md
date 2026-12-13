@@ -4,17 +4,17 @@
 <img width="716" height="381" alt="Screenshot 2026-09-17 095243" src="https://github.com/user-attachments/assets/639e6ab0-8368-4c1c-a848-991a7fe94a1d" />
 
 **List of affected entities:**
-- Source IP: `10.20.2.17`
-- User: `h.harris@thetrydaily.thm`
+- Source IP: `10.20.2[.]17`
+- User: `h.harris@thetrydaily[.]thm`
 - Host: `win-3457`
 
 **List of indicator entities:**
-- Destination IP: `67.199.248.11`
+- Destination IP: `67.199.248[.]11`
 - Destination port: `80` (HTTP)
-- URL: `http://bit.ly/3sHkX3da12340`
+- URL: `http://bit[.]ly/3sHkX3da12340`
 
 ### Investigation & Analysis
-At 09/17/2026 03:49, the firewall detected that the internal IP address `10.20.2.17` attempted to access the URL `http://bit.ly/3sHkX3da12340` on port `80`, with the destination IP address `67.199.248.11`. The internal IP address is associated with the affected entities: user `h.harris@thetrydaily.thm` and host `win-3457`.
+At 09/17/2026 03:49, the firewall detected that the internal IP address `10.20.2[.]17` attempted to access the URL `http://bit[.]ly/3sHkX3da12340` on port `80`, with the destination IP address `67.199.248[.]11`. The internal IP address is associated with the affected entities: user `h.harris@thetrydaily[.]thm` and host `win-3457`.
 
 The URL is on the company's blacklist because it has been flagged as MALICIOUS by TryDetectThis.<br>
 <img width="652" height="274" alt="Screenshot 2026-09-17 095538" src="https://github.com/user-attachments/assets/25a7a366-1a7a-4a12-b341-0bc966854071" />
