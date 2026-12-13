@@ -4,20 +4,14 @@
 Hi! I'm **Sri Septina**, an aspiring **Cybersecurity Analyst**. This portfolio documents my hands-on practice in investigating security alerts, analyzing evidence, and recommending response actions.
 
 ## Skills
-Alert Triage · Log Analysis · IOC Identification · Incident Investigation · Security Documentation
+Alert Triage | Log Analysis | IOC Identification | Incident Investigation | Security Documentation
 
-### Soft Skills
-- Analytical Thinking
-- Problem Solving
-- Attention to Detail
-- Communication
-- Teamwork
+## Tools & Environment
+**Operating systems:** Windows, Kali Linux (vm), Ubuntu (vm) \
+**Tools:** Splunk (basic log search in TryHackMe labs), Windows Event Viewer, Nmap, Cisco Packet Tracer \
+**Currently learning:** Wireshark
 
 ## Projects
-| Projects / Hands-On Lab                         | Related Projects                                       |
-| ------------------------------------------------|--------------------------------------------------------|
-| **[THM Write-ups](./THM_writeups)**              | Project 01 - Alert Investigation<br>Project 02 - Network Traffic Analysis Basics<br>Project 03 - Introduction to SIEM<br>Project 04 - Suspicious Login Investigation |
-
 | Project / Hands-on Lab | Focus |
 |------------------------|-------|
 | [Alert Investigation](./THM_writeups/Alert_Investigation/) | Phishing alert investigation |
