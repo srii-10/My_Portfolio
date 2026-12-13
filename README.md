@@ -14,9 +14,6 @@ Each project contains investigation cases and documentation of the analysis proc
 - Log Analysis
 - IOC Identification
 - Incident Investigation
-- Vulnerability Assessment
-- Windows Event Viewer
-- Linux Log Analysis
 - Security Documentation
 
 ### Soft Skills
