@@ -30,7 +30,7 @@ This activity potentially indicates a phishing email and a malicious URL related
 | True Positive (TP) | Escalation is needed for further investigation |
 
 ### Final Asessment
-Based on the available evidence and analysis, this alert is classified as a **True Positive**. The associated URL and destination IP address that have been analyzed are assessed as MALICIOUS by TryDetectThis. This activity indicates a Phishing Email attack containing a malicious URL related to Spearphishing Link T1598.003 in the MITRE ATTACK.
+Based on the available evidence and analysis, this alert is classified as a **True Positive**. The associated URL and destination IP address that have been analyzed are assessed as MALICIOUS by TryDetectThis. This activity indicates a Phishing Email attack containing a malicious URL related to Spearphishing Link T1566.002 in the MITRE ATTACK.
 
 Escalation is required for further investigation to determine whether there is outbound traffic, whether the user attempted to access the URL, or whether the host/account has been compromised.
 
