@@ -7,12 +7,9 @@ Hi! I'm **Sri Septina**, an aspiring **Cybersecurity Analyst**. This portfolio d
 Alert Triage | Log Analysis | IOC Identification | Incident Investigation | Security Documentation
 
 ## Tools & Environment
-**Operating systems:** \
-Windows | Kali Linux (vm) | Ubuntu (vm) \
-**Tools:** \
-Splunk (basic log search in TryHackMe labs) | Windows Event Viewer | Nmap | Cisco Packet Tracer \
-**Currently learning:** \
-Wireshark | THM rooms
+**Operating systems:** Windows | Kali Linux (vm) | Ubuntu (vm) \
+**Tools:** Splunk (basic log search in TryHackMe labs) | Windows Event Viewer | Nmap | Cisco Packet Tracer \
+**Currently learning:** Wireshark | THM rooms
 
 ## Projects
 | Project / Hands-on Lab | Focus |
