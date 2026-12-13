@@ -4,7 +4,7 @@
 - Alert: `Suspicious Process`
 - Affected Host: `HR_02`
 - Affected User: `Chris`
-- Process: `cudominer.exe`
+- Process: `cudominer[.]exe`
 - Timestamp: `06/05/2022 12:40 AM (PKT)`
 
 ### Investigation & Analysis
