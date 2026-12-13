@@ -4,12 +4,12 @@
 <img width="721" height="370" alt="Screenshot 2026-09-17 095131" src="https://github.com/user-attachments/assets/083a65b9-6a42-4457-ab79-715a29a355c9" />
 
 **List of related entities:**<br>
-**Sender:** `onboarding@hrconnex.thm`<br>
-**Recipient:** `j.garcia@thetrydaily.thm`<br>
-**URL:** `https://hrconnex.thm/onboarding/15400654060/j.garcia`
+**Sender:** `onboarding@hrconnex[.]thm`<br>
+**Recipient:** `j.garcia@thetrydaily[.]thm`<br>
+**URL:** `hxxps://hrconnex[.]thm/onboarding/15400654060/j.garcia`
 
 ### Investigation & Analysis
-At 09/17/2026 03:44, `onboarding@hrconnex.thm` sent a notification email to `j.garcia@thetrydaily.thm` regarding the completion of a new employee’s profile setup. The email also included a URL to `https://hrconnex.thm/onboarding/15400654060/j.garcia`.
+At 09/17/2026 03:44, `onboarding@hrconnex[.]thm` sent a notification email to `j.garcia@thetrydaily[.]thm` regarding the completion of a new employee’s profile setup. The email also included a URL to `https://hrconnex[.]thm/onboarding/15400654060/j.garcia`.
 
 The URL was analyzed using TryDetectThis and flagged as CLEAN. No malicious or suspicious activity was detected during the URL analysis.<br>
 <img width="656" height="273" alt="Screenshot 2026-09-17 095445" src="https://github.com/user-attachments/assets/a4143041-c1dc-4e83-986e-23728ebf8617" />
