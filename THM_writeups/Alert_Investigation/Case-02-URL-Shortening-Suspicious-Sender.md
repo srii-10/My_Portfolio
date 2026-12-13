@@ -19,7 +19,7 @@ The alert indicated that `urgents@amazon[.]biz` sent an email to `h.harris@thetr
 The URL was analyzed using TryDetectThis and flagged as MALICIOUS.<br>
 <img width="652" height="274" alt="Screenshot 2026-09-17 095538" src="https://github.com/user-attachments/assets/cec31998-4e47-4cc0-ab2f-69f27d00d914" />
 
-It was also discovered that the URL leads to an unknown IP address: 67.199.248[.]11, which was also flagged as MALICIOUS.<br>
+It was also discovered that the URL leads to an unknown IP address: `67.199.248[.]11`, which was also flagged as MALICIOUS.<br>
 <img width="654" height="271" alt="Screenshot 2026-09-17 095605" src="https://github.com/user-attachments/assets/8d2b73fc-de77-4337-a4cf-dc2513ac49e6" />
 
 This activity potentially indicates a phishing email and a malicious URL related to Spearphishing Link T1566.002 in MITRE ATTACK.
